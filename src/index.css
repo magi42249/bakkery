@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Oswald", "Impact", sans-serif;
+  --font-script: "Pacifico", cursive;
+  --color-brand: #E88F2A;
+  --color-brand-dark: #D17A1A;
+  --color-espresso: #2B2825;
+  --color-charcoal: #1A1816;
+  --color-cream: #FAF3EB;
+  --color-cream-border: #EADCCB;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 4.5rem;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-script {
+    font-family: var(--font-script);
+  }
+}
+
+.bakery-frame {
+  position: relative;
+}
+
+.bakery-frame::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.82);
+  pointer-events: none;
+}
+
+.bakery-frame-subtle {
+  position: relative;
+}
+
+.bakery-frame-subtle::before {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  pointer-events: none;
+}
+
+.bakery-frame-dark {
+  position: relative;
+}
+
+.bakery-frame-dark::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  pointer-events: none;
+}
+
+.section-heading-rule {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 14px;
+}
+
+.section-heading-rule::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 64px;
+  height: 10px;
+  background-color: #E88F2A;
+}
+
+.section-heading-rule::after {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 180px;
+  height: 2px;
+  background-color: #E88F2A;
+}
+
+.bg-charcoal-grain {
+  background-color: #181614;
+  background-image:
+    radial-gradient(rgba(232, 143, 42, 0.08) 1px, transparent 0),
+    radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

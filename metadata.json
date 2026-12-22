@@ -1,0 +1,6 @@
+{
+  "name": "CakeZone Artisan Bakery",
+  "description": "Artisan bakery storefront featuring freshly baked birthday cakes, tiered wedding cakes, custom celebration boxes, master chefs, and online ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
